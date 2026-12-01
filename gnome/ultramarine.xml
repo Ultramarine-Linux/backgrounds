@@ -56,9 +56,16 @@
     </wallpaper>
     <wallpaper deleted="false">
         <name>Frutiger</name>
-        <filename>/usr/share/backgrounds/ultramarine-linux/45/frutiger-light.png.png</filename>
-        <filename-dark>/usr/share/backgrounds/ultramarine-linux/45/frutiger-dark.png.png</filename-dark>
+        <filename>/usr/share/backgrounds/ultramarine-linux/45/frutiger-light.png</filename>
+        <filename-dark>/usr/share/backgrounds/ultramarine-linux/45/frutiger-dark.png</filename-dark>
         <options>zoom</options>
         <author>Aikoyori Hoshiane</author>
+    </wallpaper>
+    <wallpaper deleted="false">
+        <name>Vitruvian Mizuki</name>
+        <filename>/usr/share/backgrounds/ultramarine-linux/45/vitruvian_mizuki-light.png</filename>
+        <filename-dark>/usr/share/backgrounds/ultramarine-linux/45/vitruvian_mizuki-dark.png</filename-dark>
+        <options>zoom</options>
+        <author>Inderix</author>
     </wallpaper>
 </wallpapers>
